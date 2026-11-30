@@ -4,7 +4,8 @@ Ambient light, synced lyrics and a music wallpaper for whatever you're playing o
 Music, Amazon Music, YouTube Music or SoundCloud in your browser, or anything else that shows up in Windows' media
 controls.
 
-- **Edge light**: a glow around your screens in the album's colours, pulsing with the beat.
+- **Edge light**: a glow around your screens in the album's colours (or, like an Ambilight, the music video's),
+  pulsing with the beat.
 - **Synced lyrics** that fill in word by word as they're sung, floating at the bottom of your screen.
 - **Music wallpaper**: the song's music video (or its album cover) behind your desktop icons, in time with the
   music. Or a turntable spinning the record, which you can scratch through and turn the volume up on.
