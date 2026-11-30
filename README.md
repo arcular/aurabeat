@@ -11,7 +11,8 @@ controls.
   music. Or a turntable spinning the record, which you can scratch through and turn the volume up on.
 - **Every display your way**: each screen shows the video, the album cover, the turntable, nothing, or **side by
   side**: two halves, each the video, the turntable, the album cover or big word-by-word lyrics. Behind it all: a
-  blurred cover, black, white, or your own (even live) wallpaper.
+  blurred cover, the video itself blurred (like YouTube's ambient mode), black, white, or your own (even live)
+  wallpaper.
 - **Music selector**: browse your Spotify albums and playlists as floating 3D covers.
 - **Customise** the lyrics, the light's colours and Aurabeat's own look.
 
