@@ -32,8 +32,9 @@ to restart into it.
 
 ## Spotify
 
-Open the music selector (right-click the tray icon → **Browse music…**) and click **Connect Spotify**. You sign in with
-your own Spotify account on Spotify's own page; Aurabeat never sees your password.
+Right-click the tray icon → **Connect Spotify…** (or open Customise → **Accounts**) and follow the steps: click
+**Connect Spotify**, sign in with your own Spotify account on Spotify's own page, and click Agree. Aurabeat never sees
+your password. The Accounts page shows whether Spotify and YouTube are connected.
 
 Spotify only lets invited accounts use an app like Aurabeat. If it says yours isn't on the list, send the person who
 shared Aurabeat with you the email address of your Spotify account so they can add it, then connect again. Or click
@@ -44,7 +45,7 @@ with other music apps too.
 
 ## Music videos
 
-Right-click the tray icon → **Set up music videos…** and follow the four steps to get a free YouTube key from Google
+Right-click the tray icon → **Set up music videos…** (or Customise → **Accounts** → **Set up…**) and follow the four steps to get a free YouTube key from Google
 (about 3 minutes, once). Without one, you get the album cover instead.
 
 ## Privacy
