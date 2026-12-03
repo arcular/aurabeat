@@ -13,7 +13,9 @@ controls.
   side**: two halves, each the video, the turntable, the album cover or big word-by-word lyrics. Behind it all: a
   blurred cover, the video itself blurred (like YouTube's ambient mode), black, white, or your own (even live)
   wallpaper.
-- **Music selector**: browse your Spotify albums and playlists as floating 3D covers.
+- **Desktop player** in the bottom-left corner, straight on your wallpaper: the song, the progress, like, shuffle,
+  play/pause, skip, repeat and the music's volume (switch it on by left-clicking the tray icon).
+- **Music selector**: browse your Spotify albums and playlists as floating 3D covers, opened from the player.
 - **Customise** the lyrics, the light's colours and Aurabeat's own look.
 
 ## Install
