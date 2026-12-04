@@ -5,7 +5,7 @@ Music, Amazon Music, YouTube Music or SoundCloud in your browser, or anything el
 controls.
 
 - **Edge light**: a glow around your screens in the album's colours (or, like an Ambilight, the music video's),
-  pulsing with the beat.
+  pulsing with the beat; or equaliser bars along the edges, or a rippling wave of glow, moving with the music.
 - **Synced lyrics** that fill in word by word as they're sung, floating at the bottom of your screen.
 - **Music wallpaper**: the song's music video (or its album cover) behind your desktop icons, in time with the
   music. Or a turntable spinning the record, which you can scratch through and turn the volume up on.
@@ -13,8 +13,9 @@ controls.
   side**: two halves, each the video, the turntable, the album cover or big word-by-word lyrics. Behind it all: a
   blurred cover, the video itself blurred (like YouTube's ambient mode), black, white, or your own (even live)
   wallpaper.
-- **Desktop player** in the bottom-left corner, straight on your wallpaper: the song, the progress, like, shuffle,
-  play/pause, skip, repeat and the music's volume (switch it on by left-clicking the tray icon).
+- **Desktop player** at the bottom of your screen, straight on your wallpaper (under the album cover or the
+  turntable in side by side, otherwise in the corner, with the lyrics in the other one): the song, the progress, like,
+  shuffle, play/pause, skip, repeat and the music's volume (switch it on by left-clicking the tray icon).
 - **Music selector**: browse your Spotify albums and playlists as floating 3D covers, opened from the player.
 - **Customise** the lyrics, the light's colours and Aurabeat's own look.
 
