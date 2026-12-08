@@ -15,7 +15,8 @@ controls.
   wallpaper.
 - **Desktop player** at the bottom of your screen, straight on your wallpaper (under the album cover or the
   turntable in side by side, otherwise in the corner, with the lyrics in the other one): the song, the progress, like,
-  shuffle, play/pause, skip, repeat and the music's volume (switch it on by left-clicking the tray icon).
+  shuffle, play/pause, skip, repeat and the music's volume (switch it on by left-clicking the tray icon). Or just its
+  music button, in the corner (Customise → Display).
 - **Music selector**: browse your Spotify albums and playlists as floating 3D covers, opened from the player.
 - **Customise** the lyrics, the light's colours and Aurabeat's own look.
 
